@@ -1,0 +1,13 @@
+PANDUAN UBAH JADI APK TANPA ANDROID STUDIO (PWA + PWABUILDER)
+=============================================================
+
+1. Ekstrak file ZIP ini sehingga Anda memiliki folder berisi:
+   - index.html
+   - manifest.json
+   - sw.js
+   - icon-192.png
+   - icon-512.png
+2. Unggah folder tersebut ke layanan hosting gratis (misalnya Netlify Drop di app.netlify.com/drop, Vercel, atau GitHub Pages).
+3. Salin link HTTPS situs Anda, lalu buka https://www.pwabuilder.com
+4. Tempel link HTTPS Anda dan klik "Start" -> pilih "Package for Stores" -> pilih Android -> unduh file .apk siap instal!
+5. Atau langsung buka link tersebut di Google Chrome HP Anda -> klik titik tiga pojok kanan atas -> "Tambahkan ke Layar Utama" (Install App).
